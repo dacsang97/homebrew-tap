@@ -5,28 +5,28 @@
 class Naspeed < Formula
   desc "Transparent RUSTC_WRAPPER: crates cached once per volume, cloned copy-on-write"
   homepage "https://dacsang97.github.io/naspeed/"
-  version "0.14.0"
+  version "0.15.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dacsang97/naspeed/releases/download/v0.14.0/naspeed-v0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ac0bcbe6afd4e230b7f754119473909e6f5903b794c22d207e04da4c3be8c52f"
+      url "https://github.com/dacsang97/naspeed/releases/download/v0.15.1/naspeed-v0.15.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0368a50046a6c59c5589a3402b78b16a997d60a55eab3b37720244d833f28ada"
     end
     on_intel do
-      url "https://github.com/dacsang97/naspeed/releases/download/v0.14.0/naspeed-v0.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b93a390b7723ed539f9797c6c5ba60489c32388a6593894f6a7bf13a86026f2b"
+      url "https://github.com/dacsang97/naspeed/releases/download/v0.15.1/naspeed-v0.15.1-x86_64-apple-darwin.tar.gz"
+      sha256 "ca3712a63117c1b6c2793ced2b237cae4f9d24d818191493f9412131aac1b35c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dacsang97/naspeed/releases/download/v0.14.0/naspeed-v0.14.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "246a5ef3e7ede72dec70b507a3205d211ee7ac9b9fc5438eb309fa557ae1878d"
+      url "https://github.com/dacsang97/naspeed/releases/download/v0.15.1/naspeed-v0.15.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0f4e2d494f78413dedeecae470eb6ac06566e7f8d986c39a31011f563d932115"
     end
     on_intel do
-      url "https://github.com/dacsang97/naspeed/releases/download/v0.14.0/naspeed-v0.14.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "61eab90bed0ad825b570e9101fcb8c4de5e7404f75065dd879165404d6ce78de"
+      url "https://github.com/dacsang97/naspeed/releases/download/v0.15.1/naspeed-v0.15.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ff41d4bd0dfba1963c4318cccb30801698c2b76b5fc950293e3f92c572da85e6"
     end
   end
 
